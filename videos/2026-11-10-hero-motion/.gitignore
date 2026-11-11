@@ -1,0 +1,4 @@
+# Saídas e caches: pesados ou só desta máquina
+renders/
+motion/.hyperframes/
+motion/.thumbnails/

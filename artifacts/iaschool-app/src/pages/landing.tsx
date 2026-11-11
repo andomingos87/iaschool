@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
+import { useCallback, useEffect, useRef, useState, type CSSProperties, type ReactNode } from "react";
 import { Link } from "wouter";
 import {
   ArrowRight,
@@ -11,6 +11,7 @@ import {
   History,
   Link2,
   LoaderCircle,
+  Pause,
   Play,
   Plus,
   RotateCcw,
@@ -22,7 +23,7 @@ import {
   Users,
 } from "lucide-react";
 import { iaschool } from "@/config/iaschool";
-import { resolveLandingCta } from "@/lib/landing";
+import { pickHeroMotionFormat, resolveLandingCta } from "@/lib/landing";
 
 /**
  * Landing pública da AIESCOLA (rota `/` sem sessão).
@@ -208,7 +209,7 @@ function SectionHeader({ id, title, children }: { id: string; title: ReactNode; 
   );
 }
 
-/* Ilustração do painel: um evento com fotos abstratas, sem pessoas. */
+/* Ilustração do painel: um evento com fotos abstratas, sem pessoas. Fica no lugar do motion quando ele não toca. */
 const TILE_COLORS = ["#2447D6", "#FFD25A", "#F26B1D", "#E6EAF7", "#0F1A3D", "#7C93F0", "#FFE9A8", "#F9A66E"];
 
 function ProductMock() {
@@ -284,6 +285,124 @@ function ProductMock() {
           <Download className="size-3.5" aria-hidden /> Baixar uma a uma ou em ZIP
         </div>
       </div>
+    </div>
+  );
+}
+
+/*
+ * Motion da hero (videos/2026-11-10-hero-motion): loop de 16,5 s, sem som e com fundo
+ * transparente, do envio das fotos à entrega no WhatsApp. WebM VP9 com alfa fora do
+ * Safari, HEVC com alfa no Safari. Quem pede menos movimento, não toca o formato ou
+ * não recebe o vídeo fica com a ilustração estática (ProductMock).
+ */
+const HERO_MOTION = {
+  webm: "/video/hero-fluxo.webm",
+  hevc: "/video/hero-fluxo.mov",
+  poster: "/video/hero-fluxo-capa.webp",
+};
+
+const REDUCED_MOTION = "(prefers-reduced-motion: reduce)";
+
+function usePrefersReducedMotion() {
+  const [reduced, setReduced] = useState(() => window.matchMedia(REDUCED_MOTION).matches);
+  useEffect(() => {
+    const query = window.matchMedia(REDUCED_MOTION);
+    const onChange = () => setReduced(query.matches);
+    query.addEventListener("change", onChange);
+    return () => query.removeEventListener("change", onChange);
+  }, []);
+  return reduced;
+}
+
+/* O canto do quadro é sempre vazio: se vier opaco, o navegador ignorou o alfa. */
+function keepsTransparency(video: HTMLVideoElement) {
+  const canvas = document.createElement("canvas");
+  canvas.width = canvas.height = 2;
+  const context = canvas.getContext("2d");
+  if (!context) return true;
+  try {
+    context.drawImage(video, 0, 0, 2, 2, 0, 0, 2, 2);
+    return context.getImageData(0, 0, 1, 1).data[3] < 128;
+  } catch {
+    return true;
+  }
+}
+
+function HeroMotion() {
+  const reduced = usePrefersReducedMotion();
+  const [format] = useState(() =>
+    pickHeroMotionFormat({
+      vendor: navigator.vendor,
+      canPlayType: (type) => document.createElement("video").canPlayType(type),
+    }),
+  );
+  const [failed, setFailed] = useState(false);
+  const fail = useCallback(() => setFailed(true), []);
+
+  if (reduced || failed || !format) return <ProductMock />;
+  return <HeroMotionPlayer src={HERO_MOTION[format]} onFail={fail} />;
+}
+
+function HeroMotionPlayer({ src, onFail }: { src: string; onFail: () => void }) {
+  const ref = useRef<HTMLVideoElement>(null);
+  const [ready, setReady] = useState(false);
+  const [paused, setPaused] = useState(false);
+
+  // Toca só enquanto aparece na tela: decodificar vídeo com alfa custa CPU.
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    if (paused) {
+      video.pause();
+      return;
+    }
+    const play = () => {
+      video.muted = true;
+      video.play().catch((error: unknown) => {
+        // Reprodução automática bloqueada, como no modo de pouca energia do iPhone.
+        if (error instanceof DOMException && error.name === "NotAllowedError") onFail();
+      });
+    };
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry?.isIntersecting) play();
+      else video.pause();
+    });
+    observer.observe(video);
+    return () => observer.disconnect();
+  }, [paused, onFail]);
+
+  return (
+    <div className="relative mx-auto aspect-square w-full max-w-[560px]" data-testid="landing-hero-motion">
+      <div className="absolute inset-0 -z-10 rounded-[40px] bg-[radial-gradient(60%_60%_at_70%_30%,rgba(36,71,214,0.22),transparent),radial-gradient(50%_50%_at_20%_80%,rgba(255,210,90,0.35),transparent)] blur-2xl" />
+      {/* Enquanto o vídeo carrega fica o primeiro quadro, igual ao último do loop. */}
+      {!ready && <img src={HERO_MOTION.poster} alt="" className="absolute inset-0 size-full" />}
+      <video
+        ref={ref}
+        src={src}
+        className={`absolute inset-0 size-full ${ready ? "" : "opacity-0"}`}
+        muted
+        loop
+        playsInline
+        preload="auto"
+        disablePictureInPicture
+        disableRemotePlayback
+        aria-label="Animação em quatro etapas: a escola envia as fotos do evento, o reconhecimento facial sugere cada aluno, a equipe confere e separa por aluno, e cada família recebe o link do álbum no WhatsApp."
+        onLoadedData={(event) => (keepsTransparency(event.currentTarget) ? setReady(true) : onFail())}
+        onError={onFail}
+      />
+      <button
+        type="button"
+        onClick={() => setPaused((value) => !value)}
+        aria-label={paused ? "Reproduzir a animação" : "Pausar a animação"}
+        className={`absolute bottom-0 left-0 grid size-8 place-items-center rounded-full bg-white/80 text-[var(--lp-tinta)]/70 ring-1 ring-[var(--lp-tinta)]/10 transition hover:bg-white hover:text-[var(--lp-tinta)] ${focusRing}`}
+        data-testid="landing-hero-motion-toggle"
+      >
+        {paused ? (
+          <Play className="size-3.5 translate-x-px fill-current" aria-hidden />
+        ) : (
+          <Pause className="size-3.5 fill-current" aria-hidden />
+        )}
+      </button>
     </div>
   );
 }
@@ -503,7 +622,7 @@ export default function LandingPage() {
                 ))}
               </ul>
             </div>
-            <ProductMock />
+            <HeroMotion />
           </div>
         </section>
 

@@ -3,7 +3,7 @@
 Fonte única de acompanhamento do projeto. Vive em Markdown, na raiz, e é
 referenciado por [`CLAUDE.md`](CLAUDE.md) e [`AGENTS.md`](AGENTS.md).
 
-**Atualizado em:** 30/10/2026 — nova marca AIESCOLA registrada; SVGs no `iaschool-ui`; refino visual da landing.
+**Atualizado em:** 10/11/2026 — motion na hero da landing (loop com fundo transparente, do envio das fotos ao WhatsApp).
 
 ## Leitura do estado atual
 
@@ -56,6 +56,7 @@ fases), [`docs/spec-upload-massa-reconhecimento-facial.md`](docs/spec-upload-mas
 - [~] (30/10/2026) Landing pública em `/` para visitante sem sessão, login movido para `/entrar` (`src/pages/landing.tsx`). Verificado local em modo demonstração: desktop e 375 px sem rolagem horizontal, `/entrar` → login → painel; 333 testes em `src` e typecheck verdes. Falta: contato real em `VITE_DEMO_CONTACT_URL`, revisão jurídica do texto sobre ECA Digital e publicação.
 - [x] (30/10/2026) Refino visual da landing (skill `impeccable`, polish + layout, mantendo marca e textos): botão principal em Azul Caderno (Faísca com texto branco dava 3:1), sem rótulos em caixa alta acima dos títulos, passos como linha do tempo, recursos com um destaque e lista, segurança e FAQ em lista, anel de foco azul em todos os links, cartão do álbum sem cobrir as fotos no celular e textos secundários a no mínimo 5:1. Conferido em modo demonstração em 1280 px e 375 px, sem rolagem horizontal nem erro no console; 333 testes em `src` e typecheck verdes. Sem publicação.
 - [~] (10/11/2026) Vídeo de apresentação na landing: seção logo depois do hero, componente `LandingVideo` em `src/pages/landing.tsx` e arquivos em `public/video/` (MP4 de 34 s e 5,3 MB, capa e legenda pt-BR), gerados de `videos/2026-11-10-apresentacao-motion/`. Só baixa e toca no clique, com som; estados de carregando e erro com "Tentar de novo"; aviso de narração por IA. Verificado local em modo demonstração: 1024 px e 375 px sem rolagem horizontal, play com som, foco no vídeo, legenda com as 7 falas, estado de erro e console sem erro; 333 testes em `src` e typecheck verdes. Falta: atualizar a regra 5 de comunicação (o vídeo mostra envio por WhatsApp) e publicar.
+- [~] (10/11/2026) Motion na hero da landing: loop de 16,5 s, sem som e com fundo transparente, no lugar da ilustração estática, mostrando envio das fotos, sugestão do reconhecimento facial, conferência da equipe, separação por aluno e link do álbum no WhatsApp (logo oficial e iPhone com a conversa). Fonte em `videos/2026-11-10-hero-motion/`; componente `HeroMotion` em `src/pages/landing.tsx` e arquivos `hero-fluxo.webm` (1,3 MB), `hero-fluxo.mov` (2,3 MB) e `hero-fluxo-capa.webp` em `public/video/`. A ilustração estática fica para movimento reduzido, formato não suportado e falha. Verificado local em modo demonstração: Chromium em 1024 px e 375 px sem rolagem horizontal, pausa, parada fora da tela, queda para a ilustração em erro e em movimento reduzido, e WebKit (motor do Safari) tocando o HEVC com alfa; 336 testes em `src` e typecheck verdes. Falta: conferir em Safari e iPhone reais, atualizar a regra 5 de comunicação (o motion mostra envio por WhatsApp) e publicar.
 
 ## Álbum do responsável com link reutilizável — 16/10/2026
 
