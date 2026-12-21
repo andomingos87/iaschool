@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="social-size" content="1080x1350">
+<link rel="stylesheet" href="../../scripts/social/base.css">
+<style>
+  :root { --w: 1080px; --h: 1350px; }
+  body { background: var(--azul); }
+  .post { background: var(--azul); }
+  /* Margem lateral de 96 px: a grade do perfil corta uns 34 px de cada lado (3:4). */
+  .seguro { inset: 72px 96px; }
+  .titulo { font-size: 108px; color: #fff; max-width: 880px; margin-top: 24px; }
+  /* Névoa sobre Azul Caderno: 5,9:1 (fora da tabela; passa 4,5:1). */
+  .apoio { margin-top: 32px; max-width: 840px; color: var(--nevoa); font-size: 38px; text-wrap: balance; }
+  .logo { height: 60px; margin-top: auto; align-self: flex-start; }
+
+  /* Halo discreto atrás do celular. */
+  .halo { position: absolute; right: -40px; bottom: 120px; width: 620px; height: 620px; border-radius: 50%; background: rgba(15, 26, 61, .18); }
+
+  /* Celular desenhado: álbum com seis quadrados Névoa no lugar das fotos. Sem pessoa, sem rosto. */
+  .celular { position: absolute; right: 128px; bottom: 72px; width: 360px; height: 680px; padding: 16px; border-radius: 60px; background: var(--tinta); box-shadow: 0 40px 80px rgba(15, 26, 61, .38); }
+  .tela { position: relative; width: 100%; height: 100%; padding: 60px 24px 24px; border-radius: 46px; background: #fff; display: flex; flex-direction: column; }
+  .ilha { position: absolute; top: 18px; left: 50%; transform: translateX(-50%); width: 92px; height: 26px; border-radius: 13px; background: var(--tinta); }
+  .cabecalho { display: flex; align-items: center; gap: 14px; height: 48px; }
+  .voltar { width: 16px; height: 16px; border-left: 4px solid var(--tinta); border-bottom: 4px solid var(--tinta); transform: rotate(45deg); margin-left: 6px; }
+  .barras { display: flex; flex-direction: column; gap: 8px; }
+  .barra { height: 14px; border-radius: 7px; background: var(--tinta); }
+  .barra.fina { height: 10px; background: var(--nevoa); }
+  .grade { margin-top: 18px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .foto { aspect-ratio: 1; border-radius: 16px; background: var(--nevoa); display: grid; place-items: center; }
+  .foto svg { width: 56px; height: 56px; }
+  .baixar { margin-top: auto; height: 50px; border-radius: 25px; background: var(--azul); display: grid; place-items: center; }
+  .faisca { position: absolute; width: 76px; height: 76px; right: 496px; bottom: 676px; }
+</style>
+</head>
+<body>
+<main class="post">
+  <div class="halo"></div>
+  <svg class="faisca" viewBox="25 30 14 16" aria-hidden="true"><path fill="#FFD25A" d="M32 30Q33 37 39 38Q33 39 32 46Q31 39 25 38Q31 37 32 30Z"/></svg>
+  <div class="celular" aria-hidden="true">
+    <div class="tela">
+      <div class="ilha"></div>
+      <div class="cabecalho">
+        <span class="voltar"></span>
+        <div class="barras">
+          <span class="barra" style="width: 150px"></span>
+          <span class="barra fina" style="width: 96px"></span>
+        </div>
+      </div>
+      <div class="grade">
+        <!-- Ícone genérico de imagem (sol e montanha) em cada quadrado. -->
+        <div class="foto"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></div>
+        <div class="foto"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></div>
+        <div class="foto"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></div>
+        <div class="foto"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></div>
+        <div class="foto"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></div>
+        <div class="foto"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></div>
+      </div>
+      <div class="baixar"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></div>
+    </div>
+  </div>
+  <div class="seguro">
+    <h1 class="titulo">Cada família recebe as fotos do seu filho.</h1>
+    <p class="texto apoio">A IA sugere quem está em cada foto. A escola confere antes de enviar.</p>
+    <img class="logo" src="../../artifacts/iaschool-ui/public/brand/aiescola-logo-branco.svg" alt="AIESCOLA">
+  </div>
+</main>
+</body>
+</html>

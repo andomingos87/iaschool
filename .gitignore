@@ -65,3 +65,12 @@ Thumbs.db
 
 # Sessões do Playwright MCP (locais)
 .playwright-mcp/
+
+# Vídeos de marketing: pesados demais para o git (guardar no Drive)
+/marketing/08-videos/
+
+# Vídeos soltos (demonstrações, WhatsApp): fora do repo público
+/videos/*.mp4
+
+# Worktrees locais do Claude Code
+.claude/worktrees/

@@ -1,0 +1,23 @@
+{
+  "modelo": "gpt-image-2.5-flare",
+  "tamanho": "1088x1360",
+  "qualidade": "medium",
+  "fundo": "auto",
+  "referencias": [],
+  "prompt": "An empty Brazilian school courtyard decorated for a festa junina at the end of the afternoon, just after the party: long strings of small triangular paper flags (bandeirinhas) cross the middle of the frame between the school building and a tree, a few round paper lanterns glow softly, hay bales and corn cobs sit along a low wall, and in the lower foreground a simple wooden table holds a woven straw hat and a small unbranded mirrorless camera resting on its side, as if the photos of the event were just taken. The courtyard has no people at all.\nNatural editorial photography, shot on a full-frame camera with a 35mm lens, shallow depth of field, the table sharp and the courtyard softly out of focus, warm golden-hour light from the side, calm and welcoming mood.\nDominant colors notebook blue #2447D6, deep navy #0F1A3D, warm paper #F8F6F1, accents chalk yellow #FFD25A and spark orange #F26B1D: the paper flags are blue, yellow, orange and off-white, and the sky fades from deep navy at the top to a soft warm orange near the rooftops.\nVertical 4:5 composition: the upper 40% of the image is clean, calm negative space made only of smooth dusk sky, with no flags, branches, wires or objects in it; the flags and lanterns live in the middle band; the table and camera sit in the lower third, slightly right of center; the bottom edge is a darker paved ground with nothing important on it.\nNo people, no faces, no children, no hands. No text, no letters, no numbers, no logos, no watermarks, no brand names, no signs, no posters.",
+  "uso": {
+    "input_tokens": 370,
+    "input_tokens_details": {
+      "image_tokens": 0,
+      "text_tokens": 370
+    },
+    "output_tokens": 397,
+    "output_tokens_details": {
+      "image_tokens": 397,
+      "text_tokens": 0
+    },
+    "total_tokens": 767
+  },
+  "segundos": 15,
+  "geradoEm": "2026-10-31T15:52:31.884Z"
+}

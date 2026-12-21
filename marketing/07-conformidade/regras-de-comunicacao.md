@@ -14,16 +14,33 @@ publicar.
    o que o produto faz (autorização por finalidade, revogação, registro).
 3. **Sem número que não foi medido:** volume, velocidade, taxa de acerto, horas economizadas.
 4. **Sem depoimento, logo ou caso inventado.** Prova social só com cliente real e autorização escrita.
-5. **Sem anunciar entrega por WhatsApp.** O envio comercial está desligado.
+5. **Entrega por WhatsApp só nas peças aprovadas pela direção.** O envio comercial
+   continua desligado e é liberado quando a escola contrata. Em 10/11/2026 a direção
+   aprovou mostrar o WhatsApp, como canal do pedido de autorização e do link do
+   álbum, no vídeo de apresentação e na landing (seção do vídeo e motion da hero).
+   Nessas peças: dados fictícios e glifo oficial do WhatsApp, sem mudar cor nem
+   forma e sem sugerir parceria com a Meta. A regra 6 continua valendo: a peça
+   mostra o fluxo, não diz que o envio já está no ar. Qualquer outra peça (post,
+   reel, e-mail, anúncio, apresentação) pede confirmação da direção antes, com a
+   decisão registrada no `roteiro.md` ou no brief.
 6. **Sem prometer recurso que não está publicado.** Exemplo: álbum agrupado por evento, cadastro em massa.
 7. **Arte com IA** sempre descrita como imagem gerada por inteligência artificial.
-8. **Convite à ação** é demonstração ou piloto com material de teste, não "use com seus alunos agora".
+8. **Convite à ação** é demonstração, com material de teste, não "use com seus alunos agora".
+   Piloto é só o pago, com foto real de aluno, depois que as
+   [pendências de produção](../../docs/pendencias-producao.md) fecharem. O que a marca
+   oferece antes disso se chama demonstração (decidido em 11/11/2026).
 
 ## Achados na landing atual
 
 Revisão de 31/10/2026 em [`landing.tsx`](../../artifacts/iaschool-app/src/pages/landing.tsx),
 pela skill `eca-digital`. Proposta de texto em
 [copy da landing v2](../03-canais/landing/copy-landing-v2.md).
+
+**Corrigido no código em 11/11/2026**, sem publicação: os trechos abaixo e os da
+tabela seguinte saíram de `landing.tsx` e das descrições de `index.html`, e o
+teste `artifacts/iaschool-app/src/lib/landing-copy.test.ts` falha se voltarem.
+Os achados ficam como registro, com as linhas da versão de 31/10/2026. A
+revisão jurídica do texto novo continua pendente.
 
 ```
 [BLOQUEIA] "Nunca as de outro aluno" contradiz a entrega com fotos nítidas

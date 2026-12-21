@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="social-size" content="1080x1350">
+<link rel="stylesheet" href="../../scripts/social/base.css">
+<style>
+  :root { --w: 1080px; --h: 1350px; }
+  body, .post { background: var(--tinta); }
+  /* Margem lateral de 96 px: a grade do perfil corta uns 34 px de cada lado (3:4). */
+  .seguro { inset: 72px 96px; }
+
+  /* Grade com as fotos do evento: três conferidas pela escola (Giz) e uma sugestão da IA (Faísca). Sem pessoa, sem rosto. */
+  .grade { margin-top: 24px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+  .t { position: relative; aspect-ratio: 1; border-radius: 30px; background: rgba(255, 255, 255, .07); display: grid; place-items: center; }
+  .t > svg { width: 84px; height: 84px; fill: #fff; opacity: .14; }
+  .t.ok { background: var(--nevoa); box-shadow: 0 0 0 6px var(--giz); }
+  .t.ok > svg { fill: var(--azul); opacity: .38; }
+  .t.sug { background: rgba(255, 255, 255, .07); outline: 5px dashed var(--faisca); outline-offset: -5px; }
+  .t.sug > svg { opacity: .3; }
+  .marca { position: absolute; right: -16px; top: -16px; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 0 0 6px var(--tinta); }
+  .marca svg { width: 32px; height: 32px; }
+  .ok .marca { background: var(--giz); }
+  .sug .marca { background: var(--tinta); }
+  .sug .marca svg { width: 44px; height: 44px; }
+
+  .titulo { font-size: 108px; color: #fff; max-width: 880px; margin-top: 68px; }
+  /* Giz sobre Tinta: 11,8:1 (tabela). */
+  .titulo em { font-style: normal; color: var(--giz); }
+  /* Névoa sobre Tinta: 14:1 (o par Tinta sobre Névoa da tabela, invertido). */
+  .apoio { margin-top: 32px; max-width: 840px; color: var(--nevoa); font-size: 38px; text-wrap: balance; }
+  .logo { height: 60px; margin-top: auto; align-self: flex-start; }
+</style>
+</head>
+<body>
+<main class="post">
+  <div class="seguro">
+    <div class="grade" aria-hidden="true">
+      <div class="t"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg></div>
+      <div class="t ok"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg><span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke="#0F1A3D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+      <div class="t"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg></div>
+      <div class="t"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg></div>
+      <div class="t ok"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg><span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke="#0F1A3D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+      <div class="t"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg></div>
+      <!-- Sugestão da IA ainda sem conferência: faísca só como ícone. -->
+      <div class="t sug"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg><span class="marca"><svg viewBox="25 30 14 16"><path fill="#F26B1D" d="M32 30Q33 37 39 38Q33 39 32 46Q31 39 25 38Q31 37 32 30Z"/></svg></span></div>
+      <div class="t ok"><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z"/></svg><span class="marca"><svg viewBox="0 0 24 24" fill="none" stroke="#0F1A3D" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></div>
+    </div>
+
+    <h1 class="titulo">Cada família recebe as fotos <em>do seu filho.</em></h1>
+    <p class="texto apoio">A IA sugere quem está em cada foto. A escola confere antes de enviar.</p>
+    <img class="logo" src="../../artifacts/iaschool-ui/public/brand/aiescola-logo-escuro.svg" alt="AIESCOLA">
+  </div>
+</main>
+</body>
+</html>

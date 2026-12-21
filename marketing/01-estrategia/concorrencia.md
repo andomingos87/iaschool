@@ -12,7 +12,7 @@ pela rede social da escola e por fotógrafo ou app escolar (entrevista de
 
 | Alternativa | O que faz bem | Onde falha para a escola | Como a AIESCOLA responde | Exemplos e preços |
 | --- | --- | --- | --- | --- |
-| Grupo de mensagens da turma | Grátis, todo mundo já usa | Todo mundo vê a foto de todo mundo; sem registro de autorização | Cada família recebe só as fotos do filho | — |
+| Grupo de mensagens da turma | Grátis, todo mundo já usa | Todo mundo vê a foto de todo mundo; sem registro de autorização | Cada família recebe as fotos do filho | — |
 | Pasta compartilhada (Drive, Google Fotos) | Grátis, aguenta volume | Pasta aberta para todas as famílias; separar por aluno é manual | Separação por aluno com revisão | — |
 | Rede social da escola | Divulga a escola | Expõe a criança publicamente; não é entrega à família | Entrega privada por link | — |
 | Fotógrafo ou empresa de fotografia escolar | Foto profissional | Foco em vender foto; autorização e entrega ficam com terceiro | A escola controla autorização e entrega | A levantar |

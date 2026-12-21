@@ -18,8 +18,10 @@
 ## WhatsApp
 
 O envio de fotos pelo WhatsApp dentro do produto está desligado para uso
-comercial ([pendências de produção](../../docs/pendencias-producao.md)). Nenhuma
-peça deve anunciar entrega por WhatsApp. Usar WhatsApp para conversa
+comercial ([pendências de produção](../../docs/pendencias-producao.md)). Só as
+peças aprovadas na regra 5 das [regras de comunicação](../07-conformidade/regras-de-comunicacao.md)
+(vídeo de apresentação e landing, desde 10/11/2026) mostram entrega por WhatsApp;
+as demais pedem confirmação da direção antes. Usar WhatsApp para conversa
 comercial um a um com escolas é outra decisão, que cabe a vocês.
 
 ## Peças por canal

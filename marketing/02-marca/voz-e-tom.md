@@ -43,3 +43,4 @@ Evite também: revolucionário, robusto, inovador, sinergia, potencializar.
 | "Nossa IA identifica cada aluno automaticamente." | "A IA sugere quem está em cada foto. Uma pessoa da escola confere." | A revisão é humana e obrigatória |
 | "Totalmente de acordo com o ECA Digital." | "A família autoriza cada uso e pode retirar a autorização." | Não há homologação jurídica |
 | "Fotos prontas em minutos." | "O evento inteiro sobe de uma vez." | Tempo não medido |
+| "Cada família recebe só as fotos do seu filho." | "Cada família recebe as fotos do seu filho." ou "as fotos em que o próprio filho foi confirmado" | Colega aparece em foto de grupo, e o "só" promete exclusividade. Decidido em 11/11/2026 |

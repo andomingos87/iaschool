@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="social-size" content="1080x1920">
+<link rel="stylesheet" href="../../scripts/social/base.css">
+<style>
+  :root { --w: 1080px; --h: 1920px; }
+  /* Story 9:16: nada nos 250 px de cima nem nos 340 px de baixo (interface do Instagram). */
+  .seguro { inset: 250px 96px 340px; }
+  .faisca { width: 64px; height: 64px; display: block; margin-top: 48px; }
+  .titulo { font-size: 104px; color: var(--tinta); max-width: 888px; margin-top: 36px; }  /* Tinta sobre Papel: 15,7:1 */
+  /* Área vazia para a figurinha de enquete nativa, posta na hora de publicar. */
+  .enquete { flex: 1; }
+  .logo { height: 56px; align-self: flex-start; }
+</style>
+</head>
+<body>
+<main class="post">
+  <div class="seguro">
+    <svg class="faisca" viewBox="25 30 14 16" aria-hidden="true"><path fill="#F26B1D" d="M32 30Q33 37 39 38Q33 39 32 46Q31 39 25 38Q31 37 32 30Z"/></svg>
+    <h1 class="titulo">Como a sua escola entrega as fotos dos eventos?</h1>
+    <div class="enquete"></div>
+    <img class="logo" src="../../artifacts/iaschool-ui/public/brand/aiescola-logo.svg" alt="AIESCOLA">
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="social-size" content="1080x1920">
+<link rel="stylesheet" href="../../scripts/social/base.css">
+<style>
+  :root { --w: 1080px; --h: 1920px; }
+  /* Story 9:16: nada nos 250 px de cima nem nos 340 px de baixo (interface do Instagram). */
+  .seguro { inset: 250px 96px 340px; }
+  .bloco { margin-top: auto; margin-bottom: auto; }
+  .icone { width: 264px; height: 264px; border-radius: 64px; background: var(--nevoa); display: grid; place-items: center; }
+  .icone svg { width: 156px; height: 156px; }
+  .titulo { font-size: 112px; color: var(--tinta); max-width: 888px; margin-top: 72px; }  /* Tinta sobre Papel: 15,7:1 */
+  .logo { height: 56px; align-self: flex-start; }
+</style>
+</head>
+<body>
+<main class="post">
+  <div class="seguro">
+    <div class="bloco">
+      <!-- Ícone de gráfico de barras: o resultado da enquete. -->
+      <div class="icone"><svg viewBox="0 0 64 64" fill="none" stroke="#2447D6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 54h44"/><rect x="14" y="34" width="8" height="20" rx="2"/><rect x="28" y="22" width="8" height="32" rx="2"/><rect x="42" y="12" width="8" height="42" rx="2"/></svg></div>
+      <h1 class="titulo">Na sexta que vem a gente mostra o resultado.</h1>
+    </div>
+    <img class="logo" src="../../artifacts/iaschool-ui/public/brand/aiescola-logo.svg" alt="AIESCOLA">
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,27 @@
+/* Kit dos carrosséis em motion (4:5). Margem lateral de 96 px; nada essencial fora
+   de x 96–984 nem de y 72–1278 (a grade do perfil corta as laterais para 3:4). */
+#fundo { background: var(--papel); }
+.card { position: absolute; inset: 0; overflow: hidden; }
+.card-papel { background: var(--papel); }
+.card-tinta { background: var(--tinta); color: #fff; }
+.card-azul { background: var(--azul); color: #fff; }
+
+/* numeração "n/N": Azul sobre Papel 6,6:1; #9DB0FF sobre Tinta 8,2:1; branco sobre Azul 7,1:1 */
+.numero { position: absolute; top: 72px; right: 96px; font: 700 28px/1 "Plus Jakarta Sans", sans-serif; letter-spacing: 0.04em; color: var(--azul); }
+.card-tinta .numero { color: #9db0ff; }
+.card-azul .numero { color: #fff; }
+
+.tt { position: absolute; left: 96px; right: 96px; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; line-height: 1.05; letter-spacing: -0.025em; color: var(--tinta); }
+.card-tinta .tt, .card-azul .tt { color: #fff; }
+.tt .wd { display: inline-block; margin-right: 0.22em; }
+.tt .az { color: var(--azul); }
+.tt .gz { color: var(--giz); }
+
+.ap { position: absolute; left: 96px; right: 96px; font: 500 42px/1.28 "Plus Jakarta Sans", sans-serif; color: var(--tinta); }
+.card-tinta .ap, .card-azul .ap { color: #fff; }
+.ap.gz { color: var(--giz); font-weight: 700; }
+
+.logo { position: absolute; left: 0; right: 0; display: flex; justify-content: center; }
+.logo img { display: block; }
+
+svg .dr { stroke-dasharray: 1; }

@@ -16,7 +16,7 @@ criança" assusta o comprador antes de ele entender o benefício.
 
 > Para redes de escolas particulares que fazem eventos com fotos e hoje entregam
 > por pasta aberta ou rede social, a AIESCOLA separa as fotos por aluno e
-> entrega a cada família só as fotos do seu filho. Diferente de Drive, rede
+> entrega a cada família as fotos do seu filho. Diferente de Drive, rede
 > social ou fotógrafo terceirizado, a escola sabe quem autorizou, o que foi
 > enviado e para quem.
 
@@ -26,7 +26,7 @@ criança" assusta o comprador antes de ele entender o benefício.
 | --- | --- | --- | --- |
 | Direção | Foto no grupo errado, reclamação de família, autorização em papel | Registro de autorização e de cada entrega | Autorização por finalidade, trilha de auditoria |
 | Coordenação e comunicação | Horas separando foto por aluno | Sobe o evento inteiro e só revisa sugestões | Upload em lote, fila de revisão |
-| Família | Procura o filho entre centenas de fotos | Recebe só as fotos do filho, sem instalar app | Álbum por link, download em ZIP |
+| Família | Procura o filho entre centenas de fotos | Recebe as fotos do filho, sem instalar app | Álbum por link, download em ZIP |
 
 ## Mensagens-chave
 

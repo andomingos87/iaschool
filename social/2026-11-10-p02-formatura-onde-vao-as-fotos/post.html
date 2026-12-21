@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="social-size" content="1080x1350">
+<link rel="stylesheet" href="../../scripts/social/base.css">
+<style>
+  :root { --w: 1080px; --h: 1350px; }
+  body, .post { background: var(--azul); }
+  /* Margem lateral de 96 px: a grade do perfil corta uns 34 px de cada lado (3:4). */
+  .seguro { inset: 72px 96px; }
+  .titulo { font-size: 96px; color: #fff; margin-top: 24px; text-wrap: initial; }
+  /* Giz sobre Azul Caderno: 4,96:1, calculado (fora da tabela; título grande). */
+  .titulo em { font-style: normal; color: var(--giz); }
+  /* Névoa sobre Azul Caderno: 5,93:1, calculado (mesmo par da P01 opção A). */
+  .apoio { margin-top: 30px; max-width: 760px; color: var(--nevoa); font-size: 38px; text-wrap: balance; }
+  .rodape { margin-top: auto; display: flex; align-items: center; justify-content: space-between; }
+  .logo { height: 60px; }
+  /* Azul Caderno sobre branco: 7,1:1 (par branco e Azul Caderno da tabela, invertido). */
+  .botao { align-self: auto; background: #fff; color: var(--azul); }
+
+  /* Cena: o capelo e as fotos da formatura indo embora, cada vez mais apagadas. Sem pessoa, sem rosto. */
+  .cena { position: absolute; left: 0; top: 548px; width: 1080px; height: 600px; }
+  .halo { position: absolute; left: -76px; top: 106px; width: 520px; height: 520px; border-radius: 50%; background: rgba(15, 26, 61, .18); }
+  .capelo { position: absolute; left: 84px; top: 236px; width: 400px; height: 300px; filter: drop-shadow(0 28px 36px rgba(15, 26, 61, .35)); }
+  .foto { position: absolute; background: #fff; box-shadow: 0 18px 36px rgba(15, 26, 61, .28); width: var(--t); height: var(--t); padding: calc(var(--t) * .07); border-radius: calc(var(--t) * .12); }
+  .foto i { display: grid; place-items: center; width: 100%; height: 100%; border-radius: calc(var(--t) * .07); background: var(--nevoa); }
+  .foto svg { width: 38%; height: 38%; }
+</style>
+</head>
+<body>
+<main class="post">
+  <div class="cena" aria-hidden="true">
+    <div class="halo"></div>
+
+    <!-- Capelo desenhado: tampo e base em Tinta, borla em Giz. -->
+    <svg class="capelo" viewBox="0 0 400 300">
+      <path d="M96 150v62c0 34 208 34 208 0v-62l-104 42z" fill="#1A2A63"/>
+      <path d="M200 44 388 118 200 192 12 118z" fill="#0F1A3D"/>
+      <path d="M200 118 338 132v84" fill="none" stroke="#FFD25A" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <rect x="326" y="212" width="24" height="62" rx="9" fill="#FFD25A"/>
+      <circle cx="200" cy="118" r="11" fill="#FFD25A"/>
+    </svg>
+
+    <div class="foto" style="--t: 214px; left: 468px; top: 262px; transform: rotate(-8deg)"><i><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></i></div>
+    <div class="foto" style="--t: 176px; left: 668px; top: 152px; transform: rotate(7deg); opacity: .78"><i><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></i></div>
+    <div class="foto" style="--t: 140px; left: 826px; top: 96px; transform: rotate(-11deg); opacity: .54"><i><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></i></div>
+    <div class="foto" style="--t: 108px; left: 948px; top: 40px; transform: rotate(9deg); opacity: .32"><i><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></i></div>
+    <div class="foto" style="--t: 84px; left: 1034px; top: -2px; transform: rotate(-6deg); opacity: .18"><i><svg viewBox="0 0 48 48"><circle cx="16" cy="16" r="5" fill="#2447D6" opacity=".3"/><path d="M4 40 L18 24 L27 33 L33 27 L44 40 Z" fill="#2447D6" opacity=".3"/></svg></i></div>
+  </div>
+
+  <div class="seguro">
+    <h1 class="titulo">Depois da<br>formatura, onde<br>vão parar <em>as&nbsp;fotos?</em></h1>
+    <p class="texto apoio">Cada família recebe as fotos em que o&nbsp;filho foi confirmado.</p>
+    <div class="rodape">
+      <img class="logo" src="../../artifacts/iaschool-ui/public/brand/aiescola-logo-branco.svg" alt="AIESCOLA">
+      <span class="botao">Agende uma demonstração</span>
+    </div>
+  </div>
+</main>
+</body>
+</html>

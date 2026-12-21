@@ -1,7 +1,9 @@
 # Copy da landing, versão 2 (rascunho)
 
-**Status:** Rascunho de 31/10/2026, ainda não aplicado ao código. Base: a
-landing atual em [`landing.tsx`](../../../artifacts/iaschool-app/src/pages/landing.tsx).
+**Status:** Rascunho de 31/10/2026, aplicado ao código em 11/11/2026, sem
+publicação. Ficou de fora a pergunta de preço, que depende de decisão. Os
+trechos marcados ainda pedem revisão jurídica antes de publicar. Base: a
+landing de 31/10/2026 em [`landing.tsx`](../../../artifacts/iaschool-app/src/pages/landing.tsx).
 A estrutura das seções continua a mesma. Mudam os textos que prometem mais do
 que o produto entrega ou que dependem de revisão jurídica. Os achados estão em
 [regras de comunicação](../../07-conformidade/regras-de-comunicacao.md).
@@ -15,7 +17,7 @@ que o produto entrega ou que dependem de revisão jurídica. Os achados estão e
 ## SEO
 
 - **Meta title (51 caracteres):** AIESCOLA | Fotos da escola entregues a cada família
-- **Meta description (149 caracteres):** A escola sobe as fotos do evento, a IA separa por aluno e a equipe confere. Cada família recebe só as fotos do seu filho, com autorização registrada.
+- **Meta description (146 caracteres):** A escola sobe as fotos do evento, a IA separa por aluno e a equipe confere. Cada família recebe as fotos do seu filho, com autorização registrada.
 
 ## Hero
 
@@ -31,7 +33,7 @@ produto e serve para teste A/B. A C ataca a dor, mas puxa para o problema.
 **Subtítulo:**
 
 > A escola sobe as fotos do evento, a AIESCOLA sugere quem está em cada uma e a
-> equipe confere. Cada responsável recebe um álbum só com as fotos do próprio
+> equipe confere. Cada responsável recebe um álbum com as fotos do próprio
 > filho, com a autorização registrada.
 
 **Botão principal:** Agendar demonstração
@@ -89,7 +91,7 @@ depois da revisão jurídica, que já é pendência no BACKLOG.
 - Autorização do responsável separada por finalidade: reconhecimento facial e recebimento das fotos.
 - Se a autorização for retirada, o reconhecimento para e o acesso pelo link é interrompido.
 - Link exclusivo por família, com acesso de prazo curto que a escola pode cancelar.
-- Cada família recebe só as fotos em que o próprio filho foi confirmado pela escola.
+- Cada família recebe as fotos em que o próprio filho foi confirmado pela escola.
 - Arte gerada por IA vai com o aviso de que foi feita por inteligência artificial.
 - Registro de aprovações, envios e aberturas para a escola prestar contas.
 
@@ -99,7 +101,7 @@ depois da revisão jurídica, que já é pendência no BACKLOG.
 
 - **Direção e coordenação.** Eventos, entregas e autorizações num só lugar, com registro de tudo.
 - **Equipe da escola.** Sobe o evento inteiro de uma vez e só revisa as sugestões, sem separar foto à mão.
-- **Famílias.** Recebem só as fotos do filho, num link que abre no celular.
+- **Famílias.** Recebem as fotos do filho, num link que abre no celular.
 
 Saiu "e baixam quando quiserem": o acesso tem prazo e a escola define por
 quanto tempo guarda as fotos.
@@ -180,13 +182,12 @@ busca (validar antes de usar):
 | Trecho atual | Proposta | Motivo |
 | --- | --- | --- |
 | "construída em torno ... das regras do ECA Digital" | Removido até a revisão jurídica | Afirmação de conformidade sem homologação |
-| "nunca as de outro aluno" e FAQ "Uma família pode ver fotos de outro aluno? Não." | "só as fotos em que o próprio filho foi confirmado" e FAQ nova sobre foto de grupo | As entregas usam fotos nítidas, e colegas aparecem em foto de grupo |
+| "nunca as de outro aluno" e FAQ "Uma família pode ver fotos de outro aluno? Não." | "as fotos em que o próprio filho foi confirmado" e FAQ nova sobre foto de grupo | As entregas usam fotos nítidas, e colegas aparecem em foto de grupo |
 | "Toda imagem gerada por IA sai identificada como tal." | "Arte gerada por IA vai com o aviso de que foi feita por inteligência artificial." | O aviso está na mensagem de compartilhamento, não na imagem |
 | "separar milhares de fotos" | "sugere quem está em cada foto do evento" | Volume não medido |
 | "filtra por evento", "agrupadas por evento" | Removido | Álbum agrupado por evento só existe local |
 | "baixam quando quiserem" | Removido | Acesso tem prazo e retenção |
 | "Leve o próximo evento da sua escola" | "Veja o fluxo completo antes do próximo evento." | Foto real de aluno ainda não é permitida |
 
-**Próximos passos da peça:** revisão jurídica dos trechos marcados, decidir a
-oferta para a FAQ de preço e, depois, aplicar no `landing.tsx` com o item do
-BACKLOG.
+**Próximos passos da peça:** revisão jurídica dos trechos marcados antes de
+publicar e decidir se o preço entra na FAQ.

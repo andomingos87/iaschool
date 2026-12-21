@@ -1,0 +1,8 @@
+{
+  "voz": "cedar",
+  "falas": [
+    { "id": "c1", "texto": "Depois do evento, começa o trabalho." },
+    { "id": "c2", "texto": "A IA sugere quem está em cada foto. E uma pessoa da escola confere." },
+    { "id": "c3", "texto": "AIESCOLA. Fotos da escola, entregues a cada família." }
+  ]
+}

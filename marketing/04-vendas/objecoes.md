@@ -13,5 +13,5 @@ as objeções reais das entrevistas e demonstrações.
 | "A família precisa baixar aplicativo?" | Não. Abre o link no celular e baixa as fotos. | |
 | "Outras crianças aparecem nas fotos que eu envio?" | Em foto de grupo, sim. A escola escolhe na revisão quais fotos entram em cada entrega. | Resposta depende da homologação do termo de entrega |
 | "Quanto custa?" | R$ 6,00 por aluno por mês, com desconto em contrato trimestral, semestral e anual. Artes com IA incluídas até uma cota. Ver [oferta e preço](../01-estrategia/oferta-e-preco.md). | Percentuais de desconto e tamanho da cota ainda abertos |
-| "Quando posso usar com as fotos dos meus alunos?" | Depois que as pendências de produção fecharem. Antes disso, piloto com material de demonstração. | Não dar data sem decisão de vocês |
+| "Quando posso usar com as fotos dos meus alunos?" | Depois que as pendências de produção fecharem, no piloto pago. Antes disso, demonstração com material de teste. | Não dar data sem decisão de vocês |
 | "Onde ficam os dados e por quanto tempo?" | A definir com o jurídico. A escola escolhe o prazo de guarda de cada evento. | Encaminhar ao material para jurídico (A definir) |

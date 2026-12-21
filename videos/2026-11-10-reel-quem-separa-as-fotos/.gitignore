@@ -1,0 +1,16 @@
+# Saídas, tomadas brutas e caches: pesados ou só desta máquina
+renders/
+motion/renders/
+motion/.hyperframes/
+motion/.thumbnails/
+audio/falas/
+audio/amostras/
+__pycache__/
+
+# Música de terceiro: o repositório é público e a licença cobre usar a faixa dentro do
+# vídeo, não publicar o arquivo solto. O link para baixar fica em motion/assets/musica/LICENCA.md
+motion/assets/musica/*.mp3
+motion/assets/musica/*.wav
+
+# Pacote do revisor de reels (quadros e relatórios)
+_revisao/

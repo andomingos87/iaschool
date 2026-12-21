@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR" data-resolution="portrait" data-formato="feed">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1350" />
+    <title>Carrossel C08 - E se a IA errar?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Bricolage Grotesque: títulos. Plus Jakarta Sans: texto da marca e legenda. Inter: telas recriadas do app. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=block"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <script src="assets/icons.js"></script>
+    <script src="assets/falas.js"></script>
+    <script src="aie.js"></script>
+    <script src="assets/cards.js"></script>
+    <link rel="stylesheet" href="assets/cards.css" />
+    <style>
+      :root {
+        --papel: #f8f6f1;
+        --tinta: #0f1a3d;
+        --azul: #2447d6;
+        --faisca: #f26b1d;
+        --giz: #ffd25a;
+        --nevoa: #e6eaf7;
+        /* tema claro do app (artifacts/iaschool-ui/src/index.css), para telas recriadas */
+        --a-bg: hsl(210 40% 98%);
+        --a-fg: hsl(214 65.1% 16.9%);
+        --a-border: hsl(217 43.4% 89.6%);
+        --a-primary: hsl(221 83.2% 53.3%);
+        --a-muted: hsl(215 54.5% 95.7%);
+        --a-mutedfg: hsl(215 20.5% 45.9%);
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--papel); }
+      #root { position: relative; width: 1080px; height: 1350px; overflow: hidden; font-family: "Plus Jakarta Sans", sans-serif; color: var(--tinta); }
+      .clip { position: absolute; inset: 0; }
+
+      #fundo { background: radial-gradient(120% 90% at 50% 40%, #fbfaf6 0%, #f4f1ea 62%, #ebe7de 100%); }
+
+      /* peças comuns */
+      .cartao { position: absolute; background: #fff; border-radius: 22px; box-shadow: 0 30px 70px -30px rgba(15, 26, 61, 0.45), 0 0 0 1px rgba(15, 26, 61, 0.06); }
+      .ph { position: absolute; border-radius: 14px; background: #fff; padding: 8px; box-shadow: 0 16px 36px -14px rgba(15, 26, 61, 0.45); }
+      .ph svg { display: block; width: 100%; height: 100%; border-radius: 8px; }
+      .app { position: absolute; font-family: "Inter", sans-serif; color: var(--a-fg); background: var(--a-bg); border-radius: 24px; overflow: hidden; }
+      .cursor { position: absolute; left: 0; top: 0; width: 34px; height: 44px; transform-origin: 0 0; }
+      .cursor svg { display: block; filter: drop-shadow(0 3px 4px rgba(15, 26, 61, 0.35)); }
+      .click { position: absolute; width: 60px; height: 60px; margin: -30px 0 0 -30px; border-radius: 50%; border: 3px solid var(--azul); }
+      .touch { position: absolute; left: 0; top: 0; width: 46px; height: 46px; margin: -23px 0 0 -23px; border-radius: 50%; background: rgba(15, 26, 61, 0.22); border: 2px solid rgba(255, 255, 255, 0.9); }
+      .spark { position: absolute; }
+      .sym { position: absolute; transform-style: preserve-3d; }
+      .sym .ly { position: absolute; inset: 0; border-radius: 30%; }
+
+      /* títulos (aie.titulo) */
+      #hud .hl { position: absolute; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; line-height: 1.04; letter-spacing: -0.025em; color: var(--tinta); }
+      #hud .hl .wd { display: inline-block; margin-right: 0.24em; }
+      [data-formato="horizontal"] #hud .hl { left: 120px; top: 92px; font-size: 66px; }
+      [data-formato="vertical"] #hud .hl { left: 80px; right: 80px; top: 300px; font-size: 84px; }
+      [data-formato="quadrado"] #hud .hl { left: 72px; right: 72px; top: 88px; font-size: 64px; }
+      [data-formato="feed"] #hud .hl { left: 72px; right: 72px; top: 110px; font-size: 72px; }
+
+      /* legenda queimada (aie.legendas): fora das faixas cobertas pela interface das redes */
+      #legendas .leg { position: absolute; left: 0; right: 0; display: flex; justify-content: center; padding: 0 64px; }
+      #legendas .leg span { background: rgba(15, 26, 61, 0.9); color: #fff; font-weight: 800; line-height: 1.22; text-align: center; border-radius: 18px; padding: 12px 24px; text-wrap: balance; }
+      [data-formato="horizontal"] #legendas .leg { bottom: 64px; }
+      [data-formato="horizontal"] #legendas .leg span { font-size: 40px; max-width: 1500px; }
+      [data-formato="vertical"] #legendas .leg { top: 1400px; } /* 9:16: texto entre 250 px do topo e 340 px da base */
+      [data-formato="vertical"] #legendas .leg span { font-size: 54px; max-width: 920px; }
+      [data-formato="quadrado"] #legendas .leg { bottom: 110px; }
+      [data-formato="quadrado"] #legendas .leg span { font-size: 44px; max-width: 920px; }
+      [data-formato="feed"] #legendas .leg { bottom: 150px; }
+      [data-formato="feed"] #legendas .leg span { font-size: 46px; max-width: 920px; }
+
+      /* fecho (aie.fecho) */
+      .fecho-fundo { position: absolute; inset: 0; }
+      #fecho .slog { position: absolute; left: 0; right: 0; padding: 0 72px; text-align: center; font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; letter-spacing: -0.02em; line-height: 1.08; text-wrap: balance; }
+      #fecho .slog .wd { display: inline-block; margin: 0 0.12em; }
+      [data-formato="horizontal"] #fecho .slog { font-size: 64px; }
+      #fecho .slog { font-size: 60px; }
+      #fecho .cta { position: absolute; left: 50%; transform: translateX(-50%); }
+      #fecho .pill { background: #fff; color: var(--azul); font-family: "Bricolage Grotesque", sans-serif; font-weight: 800; font-size: 34px; padding: 16px 36px; border-radius: 999px; white-space: nowrap; }
+      #fecho .site { position: absolute; left: 0; right: 0; text-align: center; font-size: 30px; font-weight: 600; letter-spacing: 0.01em; }
+    </style>
+    <style>
+      /* C08: cartão de revisão (marcador sem rosto), painel de registro e convite */
+      .giro { position: absolute; inset: 0; transform-origin: 540px 760px; }
+      .rev { position: absolute; }
+      .ft { position: relative; border-radius: 26px; background: var(--nevoa); overflow: hidden; box-shadow: 0 26px 60px -28px rgba(15, 26, 61, 0.5), 0 0 0 1px rgba(15, 26, 61, 0.06); }
+      .ft svg { display: block; }
+      .anel { position: absolute; border-radius: 50%; }
+      .anel.ia { border: 6px dashed var(--faisca); }
+      .anel.ok { border: 7px solid var(--azul); }
+      .erro { position: absolute; inset: 0; border-radius: 26px; border: 8px solid var(--faisca); }
+      .rot { position: relative; margin-top: 18px; height: 1.8em; display: flex; justify-content: center; transform-origin: 50% 50%; }
+      .chip { position: absolute; top: 0; display: flex; align-items: center; gap: 0.3em; height: 1.8em; padding: 0 0.6em; border-radius: 999px; background: #fff; color: var(--tinta); font-weight: 800; white-space: nowrap; box-shadow: 0 8px 20px -10px rgba(15, 26, 61, 0.4); }
+      .chip.ok { color: var(--azul); }
+      .xis { position: absolute; left: 330px; top: 520px; width: 420px; height: 440px; }
+      .xis line { stroke: var(--faisca); stroke-width: 26; stroke-linecap: round; fill: none; }
+      .alerta { position: absolute; width: 64px; height: 64px; border-radius: 50%; background: var(--faisca); color: var(--tinta); font: 800 42px/64px "Bricolage Grotesque", sans-serif; text-align: center; }
+      .selo { position: absolute; left: 407px; top: 1060px; display: flex; align-items: center; gap: 10px; padding: 14px 26px; border-radius: 999px; background: var(--azul); color: #fff; font-weight: 800; font-size: 36px; }
+      .painel { position: absolute; left: 96px; right: 96px; top: 480px; border-radius: 32px; background: #fff; padding: 0 34px 26px; box-shadow: 0 30px 70px -30px rgba(15, 26, 61, 0.45), 0 0 0 1px rgba(15, 26, 61, 0.06); }
+      .painel .topo { height: 110px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid var(--nevoa); }
+      .painel .topo b { font-size: 40px; font-weight: 800; color: var(--tinta); }
+      .aprovar { display: flex; align-items: center; gap: 10px; height: 70px; padding: 0 28px; border-radius: 35px; background: var(--azul); color: #fff; font-size: 32px; font-weight: 800; }
+      .linha { display: flex; align-items: center; gap: 20px; height: 108px; border-bottom: 2px solid var(--nevoa); }
+      .linha:last-child { border-bottom: 0; }
+      .linha b { flex: 1; font-size: 36px; font-weight: 700; color: var(--tinta); }
+      .linha .ck { width: 56px; height: 56px; border-radius: 50%; background: var(--nevoa); color: var(--azul); display: grid; place-items: center; }
+      .linha .hora { font-size: 30px; font-weight: 600; color: #4a5578; }
+      .cta-bal { position: absolute; left: 0; right: 0; top: 790px; display: flex; justify-content: center; }
+      .pilula { padding: 24px 48px; border-radius: 999px; background: #fff; color: var(--azul); font: 800 46px/1 "Bricolage Grotesque", sans-serif; white-space: nowrap; box-shadow: 0 20px 40px -20px rgba(15, 26, 61, 0.6); }
+      .card-azul .ft { box-shadow: 0 26px 60px -24px rgba(15, 26, 61, 0.7); }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="25" data-width="1080" data-height="1350" data-fps="30" data-fx-chain="{&quot;version&quot;:1,&quot;nodes&quot;:[{&quot;type&quot;:&quot;truepeak&quot;,&quot;id&quot;:&quot;m1&quot;,&quot;label&quot;:&quot;Teto de entrega&quot;,&quot;params&quot;:{&quot;ceiling&quot;:-1.5,&quot;lookahead&quot;:3,&quot;release&quot;:80}}]}">
+      <div id="fundo" class="clip" data-start="0" data-duration="25" data-track-index="0"></div>
+      <div id="palco" class="clip" data-start="0" data-duration="25" data-track-index="1"></div>
+      <div id="hud" class="clip" data-start="0" data-duration="25" data-track-index="2"></div>
+      <div id="legendas" class="clip" data-start="0" data-duration="25" data-track-index="3"></div>
+      <div id="fecho" class="clip" data-start="0" data-duration="25" data-track-index="4"></div>
+      <!-- narração: um <audio> por fala (id "vo" + id da fala), gerado e nivelado pelos scripts da skill.
+      <audio id="voc1" src="assets/narracao/c1.wav" data-start="0.2" data-duration="3.4" data-track-index="6"></audio>
+      -->
+      <!-- música: licença em assets/musica/LICENCA.md; curva sob a voz por envelope_musica.py.
+      <audio id="music" src="assets/musica/faixa.mp3" data-start="0" data-duration="25" data-media-start="0" data-volume="0.34" data-fade-in="0.6" data-fade-out="2.5" data-automation="" data-track-index="7"></audio>
+      -->
+      <!-- efeitos: efeitos.py a partir de window.__sfx (ler_sfx.py).
+      <audio id="sfx" src="assets/efeitos/efeitos.wav" data-start="0" data-duration="25" data-volume="0.35" data-track-index="8"></audio>
+      -->
+    </div>
+    <script src="scene.js"></script>
+  </body>
+</html>

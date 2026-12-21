@@ -37,7 +37,7 @@ criança ou adolescente.
 | Canal | Papel no mês | Cadência | Situação |
 | --- | --- | --- | --- |
 | Contato direto com as redes | Canal principal. A equipe manda as peças marcadas a quem já conversou | A cada conversa | Lista de redes fora do repositório |
-| Instagram `@aiescolabr` | Vitrine para quem a equipe contata; carrossel para salvar e mandar | 2 a 3 posts por semana no feed, stories às sextas | Conta ainda não criada. Criar antes de 04/11 |
+| Instagram `@ai.escola` | Vitrine para quem a equipe contata; carrossel para salvar e mandar | 2 a 3 posts por semana no feed, stories às sextas | Conta criada em 31/10/2026; falta vincular à página do Facebook ([perfil](../03-canais/instagram/perfil.md)) |
 | Facebook (página AIEscola) | Repete os posts do feed do Instagram | Junto com o Instagram, depois de vincular as contas | Página criada. Sem anúncio em novembro, salvo decisão de vocês |
 | LinkedIn | Autoridade com dono e direção da rede; documentos para mandar aos contatos | 1 a 2 posts por semana | Perfil do fundador, com repost na página da empresa (Hipótese) |
 
@@ -236,7 +236,7 @@ produto e jurídico como fica o ensino médio antes de publicar.
 
 | Até | O quê |
 | --- | --- |
-| 02/11 | Criar `@aiescolabr` e vincular à página do Facebook; decisões do fim deste arquivo; modelos de arte (post 4:5, stories 9:16, capa de Reels, documento do LinkedIn) |
+| 02/11 | Vincular `@ai.escola` (criado em 31/10/2026) à página do Facebook; decisões do fim deste arquivo; modelos de arte (post 4:5, stories 9:16, capa de Reels, documento do LinkedIn) |
 | 03/11 | Textos da semana 1 aprovados |
 | 06/11 | Gravação de tela em modo demonstração para as peças 5 e 6 |
 | 09/11 | Textos das peças 9 a 12, 14, 15 e 18 enviados para revisão jurídica |
@@ -308,7 +308,7 @@ Correção mínima: público 18+ em qualquer impulsionamento
 
 ## A decidir antes de 03/11
 
-1. Criar a conta `@aiescolabr` e vincular à página AIEscola do Facebook. O
+1. Vincular `@ai.escola` (criado em 31/10/2026) à página AIEscola do Facebook. O
    LinkedIn do fundador e a página da empresa já existem?
 2. Quem produz a arte, quem publica e quem manda as peças aos contatos das redes?
 3. Destino do CTA. A bio pede demonstração, a landing está sem DNS e

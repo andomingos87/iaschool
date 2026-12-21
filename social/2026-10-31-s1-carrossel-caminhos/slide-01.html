@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="social-size" content="1080x1350">
+<link rel="stylesheet" href="../../scripts/social/base.css">
+<link rel="stylesheet" href="carrossel.css">
+<style>
+  /* Fundo reaproveitado de social/2026-10-31-formatura-onde-vao-as-fotos/fundo-1.png.
+     A cortina livre vai só até uns 33% da altura: o véu do topo segura 0,82 até 42%,
+     cobrindo título e apoio, e some em 56%, antes do capelo e da câmera. */
+  .veu-topo { background: linear-gradient(180deg, rgba(15, 26, 61, .9) 0%, rgba(15, 26, 61, .82) 42%, rgba(15, 26, 61, 0) 56%); }
+  /* Véu de baixo curto: cobre a faixa do aviso e da seta (até 13%) e some em 22%. */
+  .veu-base { background: linear-gradient(0deg, rgba(15, 26, 61, .9) 0%, rgba(15, 26, 61, .82) 13%, rgba(15, 26, 61, 0) 22%); }
+  .titulo { font-size: 100px; color: #fff; max-width: 888px; margin-top: 16px; }
+  .titulo em { font-style: normal; color: var(--giz); }   /* Giz sobre véu Tinta */
+  .apoio { margin-top: 30px; max-width: 820px; color: #fff; font-size: 36px; font-weight: 600; text-wrap: balance; }
+  .rodape { margin-top: auto; display: flex; align-items: center; justify-content: space-between; }
+  .aviso-ia { color: #fff; }
+  .seta { width: 88px; height: 88px; border-radius: 50%; background: var(--giz); display: grid; place-items: center; }
+</style>
+</head>
+<body>
+<main class="post">
+  <img class="fundo" src="fundo-1.png" alt="">
+  <div class="veu-topo"></div>
+  <div class="veu-base"></div>
+  <div class="seguro">
+    <h1 class="titulo">Depois da formatura, as fotos vão <em>para&nbsp;onde?</em></h1>
+    <p class="texto apoio">Os caminhos de sempre e o que falta em todos. Arraste para o lado.</p>
+    <div class="rodape">
+      <span class="aviso-ia">Imagem gerada por IA</span>
+      <span class="seta" aria-hidden="true"><svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#0F1A3D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </div>
+  </div>
+</main>
+</body>
+</html>

@@ -77,7 +77,7 @@ acusar ninguém. O 3 funciona como alternativa para um segundo post.
 ## 2. Qua 04/11 · Instagram · post 4:5, fixado no perfil
 
 **Objetivo:** primeiro post do perfil. Quem a equipe contatar e abrir o
-`@aiescolabr` entende a promessa em um olhar.
+`@ai.escola` entende a promessa em um olhar.
 **Pilar e ângulo:** Como funciona. A promessa da bio, explicada em quatro passos.
 
 **Ganchos (título da arte):**
@@ -105,7 +105,7 @@ confere, e a legenda usa "fotos em que o filho foi confirmado".
 >
 > A família não instala nenhum aplicativo. E a escola tem o registro de quem aprovou e do que foi enviado.
 >
-> Siga @aiescolabr para ver como funciona na prática.
+> Siga @ai.escola para ver como funciona na prática.
 >
 > #gestaoescolar #escolaparticular #coordenacaopedagogica #formatura
 
@@ -128,7 +128,7 @@ que o filho foi confirmado" na legenda) · Verdade ✓ (copy v2: hero, passos 2 
 "Álbum por link", "Registro de tudo") · Status ✓ · Marca ✓ (branco sobre Azul
 Caderno dá 7,1:1) · Plataforma ✓ · Acessibilidade ✓ · Clareza ✓.
 
-**A confirmar:** a conta `@aiescolabr` precisa existir até 04/11.
+**Perfil:** `@ai.escola`, criado em 31/10/2026 ([perfil](../03-canais/instagram/perfil.md)).
 
 ---
 
@@ -257,8 +257,8 @@ divida a pergunta em duas telas.
 
 ## Antes de publicar
 
-- Criar a conta `@aiescolabr` e vincular à página AIEscola do Facebook. Os posts
-  2 e 3 também saem no Facebook.
+- Vincular o `@ai.escola`, criado em 31/10/2026, à página AIEscola do Facebook
+  ([perfil](../03-canais/instagram/perfil.md)). Os posts 2 e 3 também saem no Facebook.
 - Fixar a peça 2 no perfil.
 - A arte de formatura em `social/2026-10-31-formatura-onde-vao-as-fotos/` ficou
   com uma legenda que fala em "grupo da turma", caminho que as redes não citaram

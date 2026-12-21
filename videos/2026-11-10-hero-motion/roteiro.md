@@ -21,8 +21,8 @@ narração, música ou efeito. O primeiro e o último quadro são iguais (confer
 ## Decisões
 
 - **WhatsApp na tela:** pedido explícito do Anderson em 10/11/2026 para este motion. A regra 5
-  de `marketing/07-conformidade/regras-de-comunicacao.md` ("sem anunciar entrega por WhatsApp")
-  continua sem atualização; fica como pendência antes de publicar a landing.
+  de `marketing/07-conformidade/regras-de-comunicacao.md` foi atualizada no mesmo dia e lista a
+  landing (com este motion) entre as peças aprovadas.
 - **A IA sugere, a escola confere:** a legenda diz "sugere", o anel só fica cheio depois do
   clique da equipe.
 - **Fontes da landing** (Bricolage Grotesque e Plus Jakarta Sans), não Inter: a peça fica no

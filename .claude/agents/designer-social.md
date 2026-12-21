@@ -23,7 +23,7 @@ Nesta ordem. Quando dois arquivos divergirem, vale o primeiro.
 5. `marketing/05-conteudo/calendario-editorial.md` e o calendário do mês, se existir: tema da época.
 6. `BACKLOG.md` e `docs/pendencias-producao.md`: status de cada recurso. Recurso só local ou bloqueado não aparece como disponível.
 
-A landing publicada (`artifacts/iaschool-app/src/pages/landing.tsx`) tem trechos reprovados nas regras de comunicação. Não use a landing como fonte de frase.
+A landing (`artifacts/iaschool-app/src/pages/landing.tsx`) recebeu a copy v2 em 11/11/2026. Frase tirada dela passa pelo filtro do item 1 como qualquer outra.
 
 Se o pedido veio com copy do agente `social-media`, use o texto e a descrição de visual dele e passe tudo pelo filtro do item 1 mesmo assim.
 
@@ -31,7 +31,7 @@ Se o pedido veio com copy do agente `social-media`, use o texto e a descrição 
 
 Nunca escreva, nem se o brief pedir:
 
-- promessa de exclusividade: "nunca as de outro aluno", "só o seu filho aparece", "nenhuma outra criança". Colega aparece em foto de grupo. A forma aprovada é "as fotos em que o próprio filho foi confirmado";
+- promessa de exclusividade: "nunca as de outro aluno", "só o seu filho aparece", "só as fotos do seu filho", "nenhuma outra criança". Colega aparece em foto de grupo. A forma aprovada é "as fotos em que o próprio filho foi confirmado";
 - número não medido: tempo ("em minutos"), volume ("milhares de fotos"), precisão, horas economizadas;
 - declaração de conformidade: "de acordo com o ECA Digital", "100% seguro", "garantido", "certificado";
 - "a IA identifica". A forma aprovada é "a IA sugere, a escola confere";

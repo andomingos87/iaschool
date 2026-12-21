@@ -143,7 +143,7 @@ no app, a aprovação fica no diálogo "Conferir fotos e mensagem".
   10/11/2026: é um diferencial, o app ainda não está em produção e o envio será
   liberado quando o cliente contratar. A regra 5 de
   [regras de comunicação](../../marketing/07-conformidade/regras-de-comunicacao.md)
-  ainda diz o contrário e precisa ser atualizada.
+  foi atualizada em 10/11/2026 com essa decisão.
 - **Logo do WhatsApp:** marca da Meta. Usado o glifo oficial (Simple Icons), sem
   mudar cor nem forma, e sem sugerir parceria.
 - Sem foto nem rosto de criança: só ilustração.

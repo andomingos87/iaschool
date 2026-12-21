@@ -1,0 +1,36 @@
+{
+  "voz": "cedar",
+  "instrucoes": "Fale como uma pessoa de verdade conversando, não como quem lê um texto. Você trabalha na coordenação de uma escola e está contando para uma colega, com interesse genuíno, como resolveu um trabalho chato. Português do Brasil, sotaque neutro, natural e próximo. A primeira frase é uma pergunta de verdade, com um pouco de curiosidade e cumplicidade. Entonação viva e variada de uma frase para outra, com leve sorriso na voz. Ritmo de conversa, nem lento nem apressado, com pequenas respirações entre as frases. Nada de locutor, nada de tom de propaganda, nada de articular cada sílaba nem de terminar toda frase do mesmo jeito.",
+  "falas": [
+    {
+      "id": "c1",
+      "texto": "Depois da festa, quem separa as fotos?",
+      "tomadas": 3
+    },
+    {
+      "id": "c2",
+      "texto": "A escola sobe o evento inteiro.",
+      "tomadas": 2
+    },
+    {
+      "id": "c3",
+      "texto": "A IA sugere quem está em cada foto.",
+      "tomadas": 2
+    },
+    {
+      "id": "c4",
+      "texto": "Uma pessoa da escola confere e corrige.",
+      "tomadas": 2
+    },
+    {
+      "id": "c5",
+      "texto": "A família recebe as fotos em que o filho foi confirmado.",
+      "tomadas": 2
+    },
+    {
+      "id": "c6",
+      "texto": "AIESCOLA. Agende uma demonstração."
+    }
+  ],
+  "origem": "v04: c1 a c5 cortadas da tomada única amostras/tomadas (cedar, escolhida em 11/11/2026); c6 gerada à parte por narrar.py"
+}

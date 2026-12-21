@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="social-size" content="1080x1350">
+<link rel="stylesheet" href="../../scripts/social/base.css">
+<style>
+  :root { --w: 1080px; --h: 1350px; }
+  /* Céu limpo só nos 25% de cima: o véu do topo vai um pouco mais fundo
+     para segurar o texto de apoio sobre o começo das bandeirinhas. */
+  .veu-topo { background: linear-gradient(180deg, rgba(15, 26, 61, .88) 0%, rgba(15, 26, 61, .62) 28%, rgba(15, 26, 61, 0) 50%); }
+  /* Véu de baixo curto, para não apagar o chapéu e a câmera. */
+  .veu-base { background: linear-gradient(0deg, rgba(15, 26, 61, .80) 0%, rgba(15, 26, 61, 0) 20%); }
+  .titulo { font-size: 86px; color: #fff; }
+  .titulo em { font-style: normal; color: var(--giz); }
+  .apoio { margin-top: 28px; max-width: 800px; color: #fff; font-size: 34px; font-weight: 600; }
+</style>
+</head>
+<body>
+<main class="post">
+  <img class="fundo" src="fundo-1.png" alt="">
+  <div class="veu-topo"></div>
+  <div class="veu-base"></div>
+  <div class="seguro">
+    <h1 class="titulo">As fotos da festa, <em>separadas por aluno</em></h1>
+    <p class="texto apoio">Cada responsável recebe só as fotos em que o&nbsp;filho aparece, com a autorização registrada.</p>
+    <div style="margin-top: auto; display: flex; align-items: center; justify-content: space-between">
+      <img class="logo" src="../../artifacts/iaschool-app/public/brand/aiescola-logo-escuro.svg" alt="AIESCOLA">
+      <span class="dominio" style="color: var(--giz)">aiescola.com.br</span>
+    </div>
+  </div>
+</main>
+</body>
+</html>

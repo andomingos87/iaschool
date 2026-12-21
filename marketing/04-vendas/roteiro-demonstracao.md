@@ -21,7 +21,7 @@
 | 5. Entrega | Preparo e aprovação da entrega | A escola aprova o que vai para cada família | — |
 | 6. Visão da família | Álbum aberto no celular, download em ZIP | Sem app, só o link | — |
 | 7. Artes (opcional) | Uma arte gerada a partir do modelo da escola | Mostrar o aviso de imagem feita por IA | — |
-| 8. Próximo passo | Nada na tela | Propor piloto com material de demonstração | — |
+| 8. Próximo passo | Nada na tela | Propor o piloto pago, que começa depois de liberar foto real de aluno. Não dar data | — |
 
 Tempo de cada passo: A definir, depois das primeiras demonstrações.
 

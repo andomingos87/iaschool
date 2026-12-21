@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="social-size" content="1080x1350"><style>
+@font-face{font-family:'Plus Jakarta Sans';src:url('assets/PlusJakartaSans.ttf')}*{box-sizing:border-box}body{margin:0;width:1080px;height:1350px;background:#f8f6f1;color:#0f1a3d;font-family:'Plus Jakarta Sans',sans-serif}.logo{position:absolute;top:55px;left:64px;width:290px;height:auto}.title{position:absolute;top:195px;left:64px;width:950px;font-size:76px;font-weight:800;line-height:1.09;letter-spacing:-2px}.photo{position:absolute;top:625px;left:0;width:1080px;height:725px;object-fit:cover;object-position:center 65%}.tag{position:absolute;bottom:46px;right:50px;background:#0f1a3d;color:white;padding:14px 22px;border-radius:40px;font-size:26px;font-weight:700}
+</style></head><body><img class="logo" src="../../artifacts/iaschool-ui/public/brand/aiescola-logo.svg" alt="AI Escola"><h1 class="title">A festa acabou.<br>E agora, como cada família encontra suas fotos?</h1><img class="photo" src="assets/foto-banco.jpg" alt=""><div class="tag">@ai_escola</div><script>document.fonts.ready.then(() => {
+  const marca = ["Bricolage Grotesque","Plus Jakarta Sans"];
+  const primeira = el => getComputedStyle(el).fontFamily.split(',')[0].trim().replace(/["']/g, '');
+  const usadas = new Set([...document.querySelectorAll('body *')]
+    // Só texto que aparece: fora script, style e o <title>/<desc> de SVG.
+    .filter(el => !['SCRIPT', 'STYLE', 'TEMPLATE', 'NOSCRIPT', 'TITLE', 'DESC'].includes(el.tagName.toUpperCase()))
+    .filter(el => el.getClientRects().length > 0)
+    .filter(el => [...el.childNodes].some(n => n.nodeType === 3 && n.textContent.trim()))
+    .map(primeira));
+  const carregou = f => [...document.fonts].some(ff => ff.family.replace(/["']/g, '') === f && ff.status === 'loaded');
+  document.documentElement.dataset.fontesFaltando = marca.filter(f => usadas.has(f) && !carregou(f)).join('|') || 'nenhuma';
+});</script></body></html>
